@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import type { MouseEvent } from "react";
 
-import logoAsset from "@/assets/logo-ideal-papelaria.jpg.asset.json";
+import logoImage from "@/assets/logo-ideal-papelaria.jpg";
 import heroImage from "@/assets/hero-papelaria.jpg";
 import cadernosImage from "@/assets/categoria-cadernos.jpg";
 import canetasImage from "@/assets/categoria-canetas.jpg";
@@ -166,7 +166,7 @@ function Logo() {
   return (
     <a href="#inicio" className="flex items-center gap-2.5">
       <img
-        src={logoAsset.url}
+        src={logoImage}
         alt=""
         width={473}
         height={473}
